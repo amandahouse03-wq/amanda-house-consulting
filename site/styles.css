@@ -59,15 +59,14 @@ p{margin:0}
 .section{padding-top:7rem;padding-bottom:7rem}
 .section h2{margin-bottom:1.5rem}
 .section h2::after{content:"";display:block;width:2.5rem;height:3px;margin-top:1.25rem;background:var(--magenta)}
-.on-navy .section h2::after{background:var(--magenta-light)}
-.explore h2::after,.about h2::after{display:none}
+.on-navy .section h2::after,.explore h2::after,.about h2::after{display:none}
 .section-lead{max-width:46rem;font-size:1.15rem;line-height:1.7;color:var(--muted)}
 
 /* explore */
 .explore h2{max-width:52rem}
 .explore p{max-width:46rem;color:var(--muted)}
 .explore .section-lead{color:var(--ink);margin-bottom:1rem}
-.showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:2rem;margin-bottom:1.5rem}
+.showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:2rem}
 .shot{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .shot-media{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--soft);border-bottom:1px solid var(--line)}
 .shot figcaption{padding:1.5rem 1.75rem 1.75rem}
