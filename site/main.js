@@ -1,4 +1,9 @@
 (function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', ''); });
+  }
+})();
+(function () {
   var form = document.getElementById('contact-form');
   if (!form) return;
   var status = form.querySelector('.form-status');
